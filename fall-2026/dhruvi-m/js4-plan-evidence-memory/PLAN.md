@@ -43,7 +43,7 @@ S1 → S4, S1 → S10 · S2 → S3, S2 → S4, S2 → S6, S2 → S8 · S3 → S5
 Collection: 10 HTTP requests, 60 seconds, 3 boards (my JS2 budget). Per-id liveness: 5 requests. Only I change a budget, by a dated entry below.
 
 ## Review log
-Reviewer: **Claude (claude.ai tutoring chat), 2026-12-06**. The scripted Claude Code review failed first (login expired: `review/claude_code_review_FAILED.json`). This reviewer also helped draft the plan, so I checked every point against the plan text myself.
+Reviewer: **Claude (Claude Opus 5.5, claude.ai tutoring chat), 2026-12-06**. The scripted Claude Code review failed first (login expired: `review/claude_code_review_FAILED.json`). This reviewer also helped draft the plan, so I checked every point against the plan text myself.
 | # | Criticism | My decision |
 |---|---|---|
 | 1 | S4 marks "gone" even when the board failed today | **Accepted, changed the plan** (below) |

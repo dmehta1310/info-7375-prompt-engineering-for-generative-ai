@@ -4,7 +4,7 @@ The agent now **plans before it runs** (PLAN.md, reviewed), **checks what it cla
 **Started from:** my JS3 agent (`../js3-filter-tool-score/`) and my JS2 collector rules and saved 2026-11-09 run (`../js2-loop-tools-diff/`).
 
 ## Language, toolchain, setup
-Python 3.12.7, standard library only; **setup: none**. git; Claude (claude.ai tutoring chat) reviewed the plan; the scripted Claude Code review failed (expired login); macOS Terminal. The run needs internet (public board APIs on the allow-list) and reads `../js2-loop-tools-diff/out/runs/2026-11-09T220326Z_LIVE` from the same repo.
+Python 3.12.7, standard library only; **setup: none**. git; Claude (Claude Opus 5.5 in my claude.ai tutoring chat) reviewed the plan; the scripted Claude Code review failed (expired login); macOS Terminal. The run needs internet (public board APIs on the allow-list) and reads `../js2-loop-tools-diff/out/runs/2026-11-09T220326Z_LIVE` from the same repo.
 
 ## Exact commands (from a fresh clone)
 - `cd info-7375-prompt-engineering-for-generative-ai/fall-2026/dhruvi-m/js4-plan-evidence-memory`
@@ -39,12 +39,13 @@ Python 3.12.7, standard library only; **setup: none**. git; Claude (claude.ai tu
 4. **Claude's review completeness**: I checked each criticism it raised; I did not check for problems it missed.
 5. **"New" across many runs**: "new" compares against memory v1 (correct for this first JS4 run; later runs should compare against the current version).
 6. **An independent reviewer**: my plan reviewer (Claude in my tutoring chat) also helped draft the plan; no classmate or TA reviewed it.
+7. **The review fix in action**: all 3 boards returned HTTP 200 in my run, so the new "failed board cannot mark postings gone" path never ran; it is in the code but not exercised by a real failure or a test.
 
 **Not claiming**
 - That the two workers are independent opinions (they are not; see PREMORTEM.md).
 - That any posting is still live after this run, or that the checks prove a posting is a good fit for Priya.
 
-**Signed:** Dhruvi Mehta
+**Signed:** Dhruvi Mehta, 2026-12-06
 
 ## Driver's seat
 | Part | What Claude should do | What I should do | Why it stays mine |

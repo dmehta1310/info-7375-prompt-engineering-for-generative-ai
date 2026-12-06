@@ -25,3 +25,8 @@ A copy of the run summary was saved with one number changed on purpose (label: `
 - Real summary → **PASS**
 - Planted summary → **FAIL**: new_ids: summary says 99, trace says 217
 Test: `tests/test_js4.py::TestChecks::test_C1_planted_number_caught`.
+
+## Which checks are really independent (my decision)
+- **Not independent:** for shortlisted postings, "still live" is checked against **today's list, the same list that produced the claim**, so it can only pass. And "location is US" uses **the same US pattern** the worker used on the same field, so if the pattern is wrong, claim and check are wrong together.
+- **Independent:** the **per-id lookup** (a separate request to the board API for a single posting) is a different source from the list my memory came from; it returned **404** for the 5 Stripe postings memory still listed (MEMORY.md). The **summary check** is also independent of the summary, because it recounts from the raw trace, and it caught the planted "99 vs 217".
+- Sponsorship and pay checks need a quote from the posting, so they can say "cannot tell", but they do not judge what the quote means.
