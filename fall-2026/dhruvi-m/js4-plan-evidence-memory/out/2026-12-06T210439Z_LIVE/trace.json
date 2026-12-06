@@ -1,0 +1,23 @@
+[
+ {
+  "board": "stripe",
+  "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+  "http": 200,
+  "jobs": 750,
+  "at": "2026-12-06T21:04:40+00:00"
+ },
+ {
+  "board": "palantir",
+  "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+  "http": 200,
+  "jobs": 302,
+  "at": "2026-12-06T21:04:41+00:00"
+ },
+ {
+  "board": "linear",
+  "url": "https://api.ashbyhq.com/posting-api/job-board/linear",
+  "http": 200,
+  "jobs": 30,
+  "at": "2026-12-06T21:04:41+00:00"
+ }
+]

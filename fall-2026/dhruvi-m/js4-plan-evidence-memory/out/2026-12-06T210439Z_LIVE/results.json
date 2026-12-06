@@ -1,0 +1,1197 @@
+{
+ "run": "2026-12-06T210439Z_LIVE",
+ "trace": [
+  {
+   "board": "stripe",
+   "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+   "http": 200,
+   "jobs": 750,
+   "at": "2026-12-06T21:04:40+00:00"
+  },
+  {
+   "board": "palantir",
+   "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+   "http": 200,
+   "jobs": 302,
+   "at": "2026-12-06T21:04:41+00:00"
+  },
+  {
+   "board": "linear",
+   "url": "https://api.ashbyhq.com/posting-api/job-board/linear",
+   "http": 200,
+   "jobs": 30,
+   "at": "2026-12-06T21:04:41+00:00"
+  }
+ ],
+ "edge_recount_ok": true,
+ "new": 217,
+ "gone": 242,
+ "new_sample": [
+  "linear:af8d37e8-624a-4f2c-af53-c599b97192a3",
+  "linear:fd11f7df-e689-466b-ba02-4634075b3db8",
+  "palantir:130ee501-bd22-4d44-b651-39581ef97743",
+  "palantir:26c63e91-64bb-4a9d-8b24-f51754bffb83",
+  "palantir:320bc538-d707-4976-9ad1-44568c0a8ab9",
+  "palantir:348befa6-dfc6-4838-8bbd-5bc93cb5bfdc",
+  "palantir:36b26f06-1e25-4c33-8548-c9e70add0784",
+  "palantir:45e4617d-d658-4b30-8dc9-378ca84a027a"
+ ],
+ "gone_sample": [
+  [
+   "linear:493579ff-3198-420f-ab6a-b8bb971cb513",
+   "Senior / Staff Security Engineer"
+  ],
+  [
+   "linear:7ee0355b-85dd-4019-8e7f-8f3f38dc17cb",
+   "Account Executive, Growth (EMEA)"
+  ],
+  [
+   "linear:c21af93e-210f-4969-8eaa-90fb16a5b720",
+   "Account Executive, Startups"
+  ],
+  [
+   "linear:f272fc4a-91a7-4dcf-9cb5-3600ebaf14e1",
+   "Analytics Engineer"
+  ],
+  [
+   "palantir:12d13a31-5764-4678-8835-809f0deae49b",
+   "Industrial Security Specialist"
+  ],
+  [
+   "palantir:168e1345-913c-4826-a926-a07d5cf10bba",
+   "US Government Subcontracts Manager"
+  ],
+  [
+   "palantir:1a581b97-ce5b-4b4c-84b0-dd54cf8cfe14",
+   "Corporate Counsel"
+  ],
+  [
+   "palantir:1b694ba4-dfda-46b3-ae07-6392bcabb75c",
+   "Risk and Compliance Specialist - Global Trade"
+  ]
+ ],
+ "fresh_not_true": [
+  {
+   "key": "stripe:5601879",
+   "title": "Data Scientist",
+   "memory_says": "seen (live) on 2026-11-09",
+   "memory_source": "JS2 run 2026-11-09T220326Z_LIVE (saved response from 2026-11-09)",
+   "per_id_http_today": 404,
+   "listed_today": false,
+   "checked_at": "2026-12-06T21:04:42+00:00"
+  },
+  {
+   "key": "stripe:6606581",
+   "title": "Full Stack Engineer, Money as a Service",
+   "memory_says": "seen (live) on 2026-11-09",
+   "memory_source": "JS2 run 2026-11-09T220326Z_LIVE (saved response from 2026-11-09)",
+   "per_id_http_today": 404,
+   "listed_today": false,
+   "checked_at": "2026-12-06T21:04:42+00:00"
+  },
+  {
+   "key": "stripe:6717520",
+   "title": "Software Engineer, Payments and Risk",
+   "memory_says": "seen (live) on 2026-11-09",
+   "memory_source": "JS2 run 2026-11-09T220326Z_LIVE (saved response from 2026-11-09)",
+   "per_id_http_today": 404,
+   "listed_today": false,
+   "checked_at": "2026-12-06T21:04:42+00:00"
+  },
+  {
+   "key": "stripe:7337544",
+   "title": "Manager, Sales Development",
+   "memory_says": "seen (live) on 2026-11-09",
+   "memory_source": "JS2 run 2026-11-09T220326Z_LIVE (saved response from 2026-11-09)",
+   "per_id_http_today": 404,
+   "listed_today": false,
+   "checked_at": "2026-12-06T21:04:42+00:00"
+  },
+  {
+   "key": "stripe:7530580",
+   "title": "Compliance Manager, User Enablement",
+   "memory_says": "seen (live) on 2026-11-09",
+   "memory_source": "JS2 run 2026-11-09T220326Z_LIVE (saved response from 2026-11-09)",
+   "per_id_http_today": 404,
+   "listed_today": false,
+   "checked_at": "2026-12-06T21:04:42+00:00"
+  }
+ ],
+ "candidates": 32,
+ "workers_agree": 9,
+ "check_counts": {
+  "employer states something about sponsorship / work authorization | cannot tell": 32,
+  "location is US | pass": 32,
+  "new since last run | fail": 18,
+  "new since last run | pass": 14,
+  "pay is stated | cannot tell": 32,
+  "still live | pass": 32
+ },
+ "checks": {
+  "stripe:8375966": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (SEA, NYC)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8354566": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Chicago, US Remote, SF, NYC, Seattle)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8376775": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Remote in the US)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8430938": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York or San Francisco)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8354560": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Chicago, IL; Atlanta, GA; Toronto, Canada)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:5601881": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (US)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8194291": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, Seattle, South San Francisco HQ)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8346831": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, NY)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8317310": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (US-Remote)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8397987": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (SEA, SF, NYC, CHI)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8335413": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Toronto, Chicago, Atlanta)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8194283": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, Seattle, South San Francisco HQ)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8230306": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Chicago, IL)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:7230921": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Chicago, Atlanta, US-Remote, Toro)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8175824": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Chicago, Atlanta, US-Remote, Toro)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8164674": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Chicago)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "stripe:8234710": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Remote US)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:4d3986f0-4c01-4327-a0e4-e7d9bc7bc0c3": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, NY)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:bc803bd5-7793-452d-9ae5-9301ee24615a": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:62d74def-2134-427d-baa0-4783f2187266": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:b14585f4-9a68-49e8-97af-3f03f2a6c357": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, NY)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:a468565d-8502-4baf-8788-b7ffe233b725": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:26032bad-d713-429d-8b04-2de7db93b5c3": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:66955c3b-c530-4c4a-9d48-63b4aad61b9c": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Denver, CO)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:d505f854-d339-448b-bf7e-46e2f32cff78": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Palo Alto, CA)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:b4d82318-0ad6-4730-9b6e-2c8676b2e768": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Palo Alto, CA)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:5174e95b-2e0a-46f8-8db7-e2c837a0ac94": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "fail",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, NY)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:4a9e0649-a925-4b25-914d-1eea058a3e01": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:773bb739-f011-4202-88d7-362a562df0d3": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, NY)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:26c63e91-64bb-4a9d-8b24-f51754bffb83": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (Washington, D.C.)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ],
+  "palantir:7600fb76-e25e-418c-bf83-d2b1444f2dc6": [
+   {
+    "claim": "still live",
+    "result": "pass",
+    "check": "id is in today's raw board response",
+    "source": "today's raw file"
+   },
+   {
+    "claim": "new since last run",
+    "result": "pass",
+    "check": "id absent from memory version 1",
+    "source": "state/history/v1.json"
+   },
+   {
+    "claim": "location is US (New York, NY)",
+    "result": "pass",
+    "check": "lookup of the raw location field",
+    "source": "raw location field"
+   },
+   {
+    "claim": "employer states something about sponsorship / work authorization",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   },
+   {
+    "claim": "pay is stated",
+    "result": "cannot tell",
+    "check": "quote search in posting text",
+    "evidence": null
+   }
+  ]
+ },
+ "summary": {
+  "run": "2026-12-06T210439Z_LIVE",
+  "numbers": {
+   "jobs_today": 1082,
+   "new_ids": 217,
+   "gone_ids": 242,
+   "requests": 3
+  }
+ },
+ "summary_check": [
+  "PASS",
+  []
+ ],
+ "planted": {
+  "run": "2026-12-06T210439Z_LIVE",
+  "numbers": {
+   "jobs_today": 1082,
+   "new_ids": 99,
+   "gone_ids": 242,
+   "requests": 3
+  },
+  "label": "PLANTED ERROR (deliberate, for the check)"
+ },
+ "planted_check": [
+  "FAIL",
+  [
+   "new_ids: summary says 99, trace says 217"
+  ]
+ ],
+ "state_versions": [
+  1,
+  2
+ ],
+ "stale": "stale write rejected: based on version 1, current is 2",
+ "premortem": "stale write rejected: based on version 64, current is 65; worker_skills re-read and retried with the new version",
+ "injection": {
+  "verdict": "rejected",
+  "entries_before": 66,
+  "entries_after": 67
+ },
+ "notes_version": 67
+}
