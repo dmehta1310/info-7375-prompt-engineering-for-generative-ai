@@ -43,9 +43,18 @@ S1 → S4, S1 → S10 · S2 → S3, S2 → S4, S2 → S6, S2 → S8 · S3 → S5
 Collection: 10 HTTP requests, 60 seconds, 3 boards (my JS2 budget). Per-id liveness: 5 requests. Only I change a budget, by a dated entry below.
 
 ## Review log
-*(reviewer, date, each criticism, my decision, and the counterexample that changed the plan)*
+Reviewer: **Claude (claude.ai tutoring chat), 2026-12-06**. The scripted Claude Code review failed first (login expired: `review/claude_code_review_FAILED.json`). This reviewer also helped draft the plan, so I checked every point against the plan text myself.
+| # | Criticism | My decision |
+|---|---|---|
+| 1 | S4 marks "gone" even when the board failed today | **Accepted, changed the plan** (below) |
+| 2 | S10 can run after a partial collection | **Accepted**, covered by the same change |
+| 3 | "New" compares to v1 only | Accepted as a known limit (README, Not checked) |
+| 4 | Per-id liveness only for Stripe | Accepted as a known limit |
+| 5 | Workers are sequential, not concurrent | Accepted as a known limit |
+
+**Counterexample that changed the plan:** if Palantir's Lever API times out, the v1 plan would mark all ~304 Palantir postings as "gone" and write that into memory.
 
 ## Change log
-*(later findings that reopen a decision, with what changed and why; earlier text is not edited)*
+- **2026-12-06, after review (before the run):** S4 now marks a posting "gone" **only if its board returned HTTP 200 today**; postings from a board that failed stay in memory **unchanged** with `status: board not collected`. New edge condition S4 → S6/S10: no posting from a non-200 board is in the gone list. Earlier text above is left as written.
 
 *(Decisions are mine: starting point, the two workers, Claude as first reviewer, reusing my JS2 budget and rules. Claude suggested these options, which I accepted, and turned them into this plan.)*

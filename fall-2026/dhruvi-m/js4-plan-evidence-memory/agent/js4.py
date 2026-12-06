@@ -215,7 +215,9 @@ def run():
                for t in trace if t.get("http") == 200)
     print(f"S2 collect: {len(today)} postings, {used} requests; edge S2->S3 recount matches trace: {edge}")
     # S3/S4 + diff
-    new_ids = sorted(set(today) - set(v1)); gone_ids = sorted(set(v1) - set(today))
+    ok_boards = {t['board'] for t in trace if t.get('http') == 200}  # review fix: failed boards cannot produce 'gone'
+    new_ids = sorted(set(today) - set(v1)); gone_ids = sorted(k for k in set(v1) - set(today) if k.split(':')[0] in ok_boards)
+    kept_unchecked = [k for k in v1 if k.split(':')[0] not in ok_boards]
     tr.update(new_ids=len(new_ids), gone_ids=len(gone_ids))
     # fresh is not true: memory says these exist; per-id liveness GET on a few Stripe ones (budget 5)
     fresh = []
@@ -251,6 +253,8 @@ def run():
                              **{k: {"title": p["title"], "location": p["location"], "source": f"JS4 run {run_id}"} for k, p in today.items()}}}
     for k in gone_ids:
         proposal["postings"][k]["status"] = f"not listed in {run_id}"
+    for k in kept_unchecked:
+        proposal["postings"][k] = dict(v1[k], status=f"board not collected in {run_id}; unchanged")
     v2 = write_store("state/seen.json", proposal, base, "state/history")
     try:
         write_store("state/seen.json", {"postings": {}}, base)   # a second writer still holding the old version
