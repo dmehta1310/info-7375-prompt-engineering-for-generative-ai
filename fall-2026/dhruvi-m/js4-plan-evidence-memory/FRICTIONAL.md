@@ -1,6 +1,8 @@
 # FRICTIONAL: my honest log (JS4)
 *How this file was written: the events and decisions are mine; Claude (my tutoring chat) wrote the sentences from events I confirmed. Each entry points to a commit or file.*
 
+**My reflection (my own words):** "I was genuinely surprised that 242 jobs disappeared between Nov 9 and today."
+
 ## 2026-12-06: The scripted plan review failed
 - **What happened:** my plan was committed first, then `python3 agent/js4.py review` ran Claude Code to review it, but its login had expired ("this login reached its time limit"). The failed attempt is saved in `review/claude_code_review_FAILED.json`.
 - **What I did:** with little time left, the Claude in my tutoring chat reviewed the plan instead. It had also helped draft the plan, so it is not an independent reviewer; I checked each point against the plan text before deciding (PLAN.md, Review log).
