@@ -54,3 +54,5 @@ Python 3.12.7, standard library only; **setup: none**. git; Claude (Claude Opus 
 | The checks | Write checks and run them | **Decide which check counts as independent** of the claim it checks | A check that reads the same thing as the generator is not evidence; only I can sign off that a check fails differently |
 | The memory | Write the versioned store | Approve what goes into memory | Memory decides what I'm told is "new" next time |
 | The workers | Write both workers | Judge honestly whether they are independent | Two copies of my own rules are not two opinions |
+
+**Fresh-clone test:** `evidence/fresh_clone_test.txt` (tests run from a new clone of GitHub).
