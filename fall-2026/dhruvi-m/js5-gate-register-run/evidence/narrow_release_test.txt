@@ -1,0 +1,2 @@
+Live proposal decision: ('DEFER', 'Live approval disabled by owner release decision')
+PASS: Narrow release restriction
