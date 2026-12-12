@@ -1,0 +1,62 @@
+[
+  {
+    "id": "8401662",
+    "board": "stripe",
+    "title": "Accounting Analyst",
+    "location": "Bengaluru",
+    "url": "https://stripe.com/jobs/search?gh_jid=8401662",
+    "content_hash": "290b86b3eb81d2ccd77b019b2188b4bd4bf1059624c4e622f290c69845847e57",
+    "authorization": "unknown",
+    "decision": "DEFER",
+    "reason": "Human eligibility review required",
+    "verification": "MATCHED_FRESH_RESPONSE"
+  },
+  {
+    "id": "8411217",
+    "board": "stripe",
+    "title": "Accounts Payable Analyst",
+    "location": "Bengaluru",
+    "url": "https://stripe.com/jobs/search?gh_jid=8411217",
+    "content_hash": "3143a30eefd5f0194b9b8f4682597704ad46783dd84807b20ca15c64a033a682",
+    "authorization": "unknown",
+    "decision": "DEFER",
+    "reason": "Human eligibility review required",
+    "verification": "MATCHED_FRESH_RESPONSE"
+  },
+  {
+    "id": "8375966",
+    "board": "stripe",
+    "title": "Accounts Receivable Analyst",
+    "location": "SEA, NYC",
+    "url": "https://stripe.com/jobs/search?gh_jid=8375966",
+    "content_hash": "a7c43c63d719ae74a61bc851c75ddf5df6bcbc68e2c34b7781a14259801c4eba",
+    "authorization": "unknown",
+    "decision": "DEFER",
+    "reason": "Human eligibility review required",
+    "verification": "MATCHED_FRESH_RESPONSE"
+  },
+  {
+    "id": "8354566",
+    "board": "stripe",
+    "title": "AMER Data Analyst - Sales Strategy and Operations",
+    "location": "Chicago, US Remote, SF, NYC, Seattle",
+    "url": "https://stripe.com/jobs/search?gh_jid=8354566",
+    "content_hash": "022850a0d5746cac8eb34c17f212364125cff0ad5b6be6138266e61732513ef7",
+    "authorization": "unknown",
+    "decision": "DEFER",
+    "reason": "Human eligibility review required",
+    "verification": "MATCHED_FRESH_RESPONSE"
+  },
+  {
+    "id": "8376775",
+    "board": "stripe",
+    "title": "Analyst Relations Senior Manager",
+    "location": "Remote in the US",
+    "url": "https://stripe.com/jobs/search?gh_jid=8376775",
+    "content_hash": "ce89b032d27afa828cf60c806bafa5d4c7ac6a83b58f206e8aef1294b48a576d",
+    "authorization": "unknown",
+    "decision": "DEFER",
+    "reason": "Human eligibility review required",
+    "verification": "MATCHED_FRESH_RESPONSE"
+  }
+]

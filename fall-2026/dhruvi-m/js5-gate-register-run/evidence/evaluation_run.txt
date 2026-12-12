@@ -1,0 +1,21 @@
+Suitable analyst: ELIGIBLE | PASS
+Suitable scientist: ELIGIBLE | PASS
+Dead posting: REFUSE | PASS
+Non-US location: REFUSE | PASS
+Authorization mismatch: REFUSE | PASS
+Keyword false friend: REFUSE | PASS
+Missing evidence: DEFER | PASS
+Unclear authorization: DEFER | PASS
+Conflicting authorization: ESCALATE | PASS
+Unsuitable responsibilities: REFUSE | PASS
+Unverified liveness: DEFER | PASS
+Outside allowed boards: REFUSE | PASS
+{
+  "mode": "synthetic",
+  "evaluated": 12,
+  "skipped": 10,
+  "skip_rate": 83.33,
+  "passed": 12,
+  "false_skips": 0,
+  "unsafe_acceptances": 0
+}

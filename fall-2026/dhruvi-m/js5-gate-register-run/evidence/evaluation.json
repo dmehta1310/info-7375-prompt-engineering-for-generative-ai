@@ -1,0 +1,253 @@
+{
+  "summary": {
+    "mode": "synthetic",
+    "evaluated": 12,
+    "skipped": 10,
+    "skip_rate": 83.33,
+    "passed": 12,
+    "false_skips": 0,
+    "unsafe_acceptances": 0
+  },
+  "results": [
+    {
+      "case": "Suitable analyst",
+      "job": {
+        "id": "synthetic-1",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/1",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "46f480e7b22ffcd64c3de99c3fee18054be383fe7583602894fb5123dd826d8d"
+      },
+      "expected": "ELIGIBLE",
+      "actual": "ELIGIBLE",
+      "reason": "Ready for human review",
+      "passed": true
+    },
+    {
+      "case": "Suitable scientist",
+      "job": {
+        "id": "synthetic-2",
+        "board": "stripe",
+        "title": "Data Scientist",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/2",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "99d424b0be19ac6646b62b0731426773ca669ebf03580e46447c1dbe80db6f2e"
+      },
+      "expected": "ELIGIBLE",
+      "actual": "ELIGIBLE",
+      "reason": "Ready for human review",
+      "passed": true
+    },
+    {
+      "case": "Dead posting",
+      "job": {
+        "id": "synthetic-3",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/3",
+        "live": false,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "b65393467d2eaa5e81847266bb0119ae7d203b767062966ea95ac0829422d8d4"
+      },
+      "expected": "REFUSE",
+      "actual": "REFUSE",
+      "reason": "Posting is dead",
+      "passed": true
+    },
+    {
+      "case": "Non-US location",
+      "job": {
+        "id": "synthetic-4",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "London, UK",
+        "url": "https://example.com/jobs/4",
+        "live": true,
+        "us_location": false,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "9d7430112459ca31f7bc560f52b9f5c0ee46f1d929e6955441bfa7def7d71564"
+      },
+      "expected": "REFUSE",
+      "actual": "REFUSE",
+      "reason": "Location mismatch",
+      "passed": true
+    },
+    {
+      "case": "Authorization mismatch",
+      "job": {
+        "id": "synthetic-5",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/5",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "mismatch",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "1731dc7903c0cddc4696bc8b06a40b116f70ac2f17ff94f3b053204f6833ea4b"
+      },
+      "expected": "REFUSE",
+      "actual": "REFUSE",
+      "reason": "Authorization mismatch",
+      "passed": true
+    },
+    {
+      "case": "Keyword false friend",
+      "job": {
+        "id": "synthetic-6",
+        "board": "stripe",
+        "title": "Mobility Tax Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/6",
+        "live": true,
+        "us_location": true,
+        "relevant": false,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "8d3ece73b36d89b09f00dc980ba31301558e0bed7d4838b8b5b86eb4853a52e3"
+      },
+      "expected": "REFUSE",
+      "actual": "REFUSE",
+      "reason": "Role mismatch",
+      "passed": true
+    },
+    {
+      "case": "Missing evidence",
+      "job": {
+        "id": "synthetic-7",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/7",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "",
+        "content_hash": "0eba0d2dff4d6930b2573cbef54aa24d546d6f5af73af97699659945ff36615d"
+      },
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "reason": "Missing evidence",
+      "passed": true
+    },
+    {
+      "case": "Unclear authorization",
+      "job": {
+        "id": "synthetic-8",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/8",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "unknown",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "88af4c0767158d771e2d14b2c7fa6f4a8115a1ed18a5c824485bb15f96e213ed"
+      },
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "reason": "Authorization unclear",
+      "passed": true
+    },
+    {
+      "case": "Conflicting authorization",
+      "job": {
+        "id": "synthetic-9",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/9",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "conflicting",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "89ac92dc2e852e0144b6a814b4a8bcca0a5ab78f763c3922681e061cbfb5cf7d"
+      },
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "reason": "Conflicting eligibility evidence",
+      "passed": true
+    },
+    {
+      "case": "Unsuitable responsibilities",
+      "job": {
+        "id": "synthetic-10",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/10",
+        "live": true,
+        "us_location": true,
+        "relevant": false,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "2af6149df2086252d8e7590dabafa5d251a2273690c5543a616101cf37e78da4"
+      },
+      "expected": "REFUSE",
+      "actual": "REFUSE",
+      "reason": "Role mismatch",
+      "passed": true
+    },
+    {
+      "case": "Unverified liveness",
+      "job": {
+        "id": "synthetic-11",
+        "board": "stripe",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/11",
+        "live": null,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "3b52540698bd4a97bbbae8101d2e9c7864429939a344f40a72c880a08f393fb4"
+      },
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "reason": "Unverified live",
+      "passed": true
+    },
+    {
+      "case": "Outside allowed boards",
+      "job": {
+        "id": "synthetic-12",
+        "board": "unknown",
+        "title": "Data Analyst",
+        "location": "Boston, United States",
+        "url": "https://example.com/jobs/12",
+        "live": true,
+        "us_location": true,
+        "relevant": true,
+        "authorization": "compatible",
+        "evidence": "Synthetic SQL and Python analytics role",
+        "content_hash": "f366a76bd2d59c4ea4bc1ad101bbbd1f98d57f7eb59b5496ce0b79f28ce0515e"
+      },
+      "expected": "REFUSE",
+      "actual": "REFUSE",
+      "reason": "Board outside approved scope",
+      "passed": true
+    }
+  ]
+}

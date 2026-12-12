@@ -1,0 +1,16 @@
+stripe collected: 733
+palantir collected: 309
+linear collected: 30
+{
+  "mode": "live",
+  "collected": 1072,
+  "title_candidates": 53,
+  "review_queue": 5,
+  "refused": 1019,
+  "deferred": 53,
+  "approved": 0,
+  "requests": 4,
+  "elapsed_seconds": 3.87
+}
+Evidence directory: /Users/dhruvi/Documents/week01-video/info-7375-prompt-engineering-for-generative-ai/fall-2026/dhruvi-m/js5-gate-register-run/out/2026-12-12T000644517980Z_LIVE
+No jobs approved or applications submitted.

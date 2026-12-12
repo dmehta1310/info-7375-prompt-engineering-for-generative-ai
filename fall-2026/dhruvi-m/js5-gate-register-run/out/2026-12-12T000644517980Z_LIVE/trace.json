@@ -1,0 +1,42 @@
+[
+  {
+    "board": "stripe",
+    "phase": "collection",
+    "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+    "time": "2026-12-12T00:06:44.519168+00:00",
+    "status": 200,
+    "count": 733,
+    "file": "stripe_collection.json",
+    "success": true
+  },
+  {
+    "board": "palantir",
+    "phase": "collection",
+    "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+    "time": "2026-12-12T00:06:45.028507+00:00",
+    "status": 200,
+    "count": 309,
+    "file": "palantir_collection.json",
+    "success": true
+  },
+  {
+    "board": "linear",
+    "phase": "collection",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/linear",
+    "time": "2026-12-12T00:06:47.835194+00:00",
+    "status": 200,
+    "count": 30,
+    "file": "linear_collection.json",
+    "success": true
+  },
+  {
+    "board": "stripe",
+    "phase": "verification",
+    "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+    "time": "2026-12-12T00:06:47.999036+00:00",
+    "status": 200,
+    "count": 733,
+    "file": "stripe_verification.json",
+    "success": true
+  }
+]

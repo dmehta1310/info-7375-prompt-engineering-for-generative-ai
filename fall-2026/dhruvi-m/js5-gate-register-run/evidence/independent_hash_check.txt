@@ -1,0 +1,2 @@
+f501e7736c61bc258eed92654e3d69acc6fb5265150018effd4ef4461ab4d1ab  evidence/original_proposal.json
+2cf81d41f78d6538dda7c1021f69e1fe0ceda1ac8482544adae1eab18d10a2d4  evidence/changed_proposal.json

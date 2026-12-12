@@ -1,0 +1,17 @@
+test_attention_budget (test_gate.TestGate.test_attention_budget) ... ok
+test_changed_posting (test_gate.TestGate.test_changed_posting) ... ok
+test_evaluation_cases (test_gate.TestGate.test_evaluation_cases) ... ok
+test_expired_proposal (test_gate.TestGate.test_expired_proposal) ... ok
+test_forbidden_action (test_gate.TestGate.test_forbidden_action) ... ok
+test_malformed_proposal (test_gate.TestGate.test_malformed_proposal) ... ok
+test_missing_approval (test_gate.TestGate.test_missing_approval) ... ok
+test_not_explicitly_approved (test_gate.TestGate.test_not_explicitly_approved) ... ok
+test_revoked_approval (test_gate.TestGate.test_revoked_approval) ... ok
+test_scope_change (test_gate.TestGate.test_scope_change) ... ok
+test_unauthorized_reviewer (test_gate.TestGate.test_unauthorized_reviewer) ... ok
+test_valid_approval (test_gate.TestGate.test_valid_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
