@@ -1,0 +1,35 @@
+{
+ "prediction": "docs/06-premortem.md (commit cef205b, 2026-12-17)",
+ "trigger": {
+  "rule": "OLD exact-match rule (Reallocation Engine build_roles_json.py)",
+  "at": "2026-12-19T20:41:24+00:00",
+  "results": [
+   {
+    "asked_name": "Stripe",
+    "my_list_expects": "MATCH",
+    "rule_says": "NO_RECORD_IN_DATASET",
+    "disagree": true
+   },
+   {
+    "asked_name": "Stripe, Inc.",
+    "my_list_expects": "MATCH",
+    "rule_says": "MATCH",
+    "disagree": false
+   },
+   {
+    "asked_name": "Palantir",
+    "my_list_expects": "UNSURE",
+    "rule_says": "NO_RECORD_IN_DATASET",
+    "disagree": true
+   },
+   {
+    "asked_name": "Linear",
+    "my_list_expects": "UNSURE",
+    "rule_says": "NO_RECORD_IN_DATASET",
+    "disagree": true
+   }
+  ],
+  "independent_check": "my hand-made list (data/hand_name_list.csv), made by looking at the CSV myself",
+  "flagged": 3
+ }
+}

@@ -1,0 +1,5 @@
+asked_name,csv_row_i_saw,expected_result,made_by
+Stripe,STRIPE INC,MATCH,Dhruvi (by looking at the rows myself on 2026-12-19)
+"Stripe, Inc.",STRIPE INC,MATCH,Dhruvi (by looking at the rows myself on 2026-12-19)
+Palantir,PALANTIR TECHNOLOGIES INC,UNSURE,Dhruvi (by looking at the rows myself on 2026-12-19)
+Linear,LINEAR DIMENSIONS SEMICONDUCTOR INC,UNSURE,Dhruvi (by looking at the rows myself on 2026-12-19)
