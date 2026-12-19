@@ -1,0 +1,1 @@
+{"max_requests": 60, "max_seconds": 120, "note": "3 board lists + up to 57 per-posting liveness lookups per run. Only the owner changes this file."}

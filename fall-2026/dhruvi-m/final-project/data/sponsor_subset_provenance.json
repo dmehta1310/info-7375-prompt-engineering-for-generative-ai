@@ -1,0 +1,30 @@
+{
+ "source_file": "the-reallocation-engine/data/80-days-to-stay/80-days-csv/mapped_student_employment_targets_v3.csv",
+ "rows_in_source": 30369,
+ "rows_kept": 3,
+ "columns_kept": [
+  "company_name",
+  "Total Approvals",
+  "Total Denials",
+  "Approval_Rate"
+ ],
+ "columns_never_copied": [
+  "industry",
+  "website",
+  "city",
+  "state",
+  "zip_code",
+  "phone",
+  "year_incorporated",
+  "company_age_years",
+  "executive_officers",
+  "board_directors",
+  "total_funding",
+  "latest_funding_amount",
+  "latest_funding_stage",
+  "latest_funding_date",
+  "median_salary_offered",
+  "top_job_titles_sponsored"
+ ],
+ "built": "2026-12-19"
+}

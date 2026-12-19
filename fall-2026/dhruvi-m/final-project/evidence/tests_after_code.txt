@@ -1,0 +1,23 @@
+test_G1_non_us_is_NO (test_agent.TestGate.test_G1_non_us_is_NO) ... ok
+test_G2_404_or_no_check_is_NOT_YET (test_agent.TestGate.test_G2_404_or_no_check_is_NOT_YET) ... ok
+test_G3_unsure_name_is_SOMEONE_ELSE (test_agent.TestGate.test_G3_unsure_name_is_SOMEONE_ELSE) ... ok
+test_G4_batches_of_10 (test_agent.TestGate.test_G4_batches_of_10) ... ok
+test_G5_agent_cannot_approve (test_agent.TestGate.test_G5_agent_cannot_approve) ... ok
+test_G6_changed_list_voids_yes (test_agent.TestGate.test_G6_changed_list_voids_yes) ... ok
+test_G7_yes_expires_after_3_days (test_agent.TestGate.test_G7_yes_expires_after_3_days) ... ok
+test_G8_fingerprint_covers_what_the_approver_sees (test_agent.TestGate.test_G8_fingerprint_covers_what_the_approver_sees) ... ok
+test_G9_posting_text_cannot_change_the_decision (test_agent.TestGate.test_G9_posting_text_cannot_change_the_decision) ... ok
+test_M1_stale_write_rejected (test_agent.TestPolicyAndMemory.test_M1_stale_write_rejected) ... ok
+test_P1_only_https_GET_to_allow_list (test_agent.TestPolicyAndMemory.test_P1_only_https_GET_to_allow_list) ... ok
+test_P2_budget_is_enforced (test_agent.TestPolicyAndMemory.test_P2_budget_is_enforced) ... ok
+test_S1_stripe_matches_STRIPE_INC_under_my_rule (test_agent.TestSponsorRule.test_S1_stripe_matches_STRIPE_INC_under_my_rule) ... ok
+test_S2_old_rule_misses_stripe_my_premortem (test_agent.TestSponsorRule.test_S2_old_rule_misses_stripe_my_premortem) ... ok
+test_S3_linear_only_first_word_matches_so_unsure (test_agent.TestSponsorRule.test_S3_linear_only_first_word_matches_so_unsure) ... ok
+test_S4_unknown_company_is_no_record_never_does_not_sponsor (test_agent.TestSponsorRule.test_S4_unknown_company_is_no_record_never_does_not_sponsor) ... ok
+test_S5_officer_and_director_names_are_never_read (test_agent.TestSponsorRule.test_S5_officer_and_director_names_are_never_read) ... ok
+test_404_means_not_yet (test_my_gate.MyGateTest.test_404_means_not_yet) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.004s
+
+OK
