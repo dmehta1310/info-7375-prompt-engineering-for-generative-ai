@@ -31,5 +31,39 @@
   ],
   "independent_check": "my hand-made list (data/hand_name_list.csv), made by looking at the CSV myself",
   "flagged": 3
+ },
+ "recovery": {
+  "rule": "MY rule (docs/01-brief.md: ignore INC; first word must match; unsure if only that)",
+  "at": "2026-12-19T20:42:13+00:00",
+  "results": [
+   {
+    "asked_name": "Stripe",
+    "my_list_expects": "MATCH",
+    "rule_says": "MATCH",
+    "disagree": false
+   },
+   {
+    "asked_name": "Stripe, Inc.",
+    "my_list_expects": "MATCH",
+    "rule_says": "MATCH",
+    "disagree": false
+   },
+   {
+    "asked_name": "Palantir",
+    "my_list_expects": "UNSURE",
+    "rule_says": "UNSURE",
+    "disagree": false
+   },
+   {
+    "asked_name": "Linear",
+    "my_list_expects": "UNSURE",
+    "rule_says": "UNSURE",
+    "disagree": false
+   }
+  ],
+  "independent_check": "my hand-made list (data/hand_name_list.csv), made by looking at the CSV myself",
+  "flagged": 0,
+  "reviewed_by": "Dhruvi Mehta",
+  "status": "recovered and reviewed"
  }
 }
