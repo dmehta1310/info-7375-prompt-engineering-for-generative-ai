@@ -34,7 +34,8 @@ python3 agent/check_links.py                                   # every link in t
 
 ## What ran, and what did not
 **Ran (2026-12-19):** 18 tests pass, including mine (`evidence/tests_after_code.txt`); live run `out/2026-12-19T203822Z_LIVE` (3 boards answered; 128 new and 364 gone since my Dec 6 memory; 15 READY, 14 SOMEONE_ELSE; 32/60 requests); controlled failure triggered and recovered (`evidence/controlled_failure.json`); evaluation (`evidence/eval.json`): held-out relevance **31/35 (misses my 9/10 pass mark)**, name variants 4/4, liveness vs my browser checks 10/10, deliberate failure cases 11/11.
-**Did not run / not done:** no closed live job was tested; no batch was approved in the recorded run (the approve command is tested in `tests/test_agent.py` and failure cases F6–F8); the dataset date range is not shown; Linear has no per-job liveness check.
+**Human gate on real jobs:** I approved batch 1 of run `2026-12-19T223145Z_LIVE` (fingerprint `34337b17…64dd1`, expires 2026-12-22) and `check` confirmed it counts (`state/approval.json`). **Bug found and fixed:** the second run re-counted 364 already-gone jobs; after the fix the next run reported 0 gone (commit `298aed1`; see FRICTIONAL.md). **Stranger run:** my friend P ran it from this README; see [STRANGER-RUN.md](STRANGER-RUN.md).
+**Did not run / not done:** no closed live job was tested; the dataset date range is not shown; Linear has no per-job liveness check.
 
 ## The packet (ten documents)
 1. [Brief](docs/01-brief.md) · 2. [Data boundary](docs/02-data-boundary.md) · 3. [Action-surface map](docs/03-action-surface.md) · 4. [Plan](docs/04-plan.md) · 5. [Gates](docs/05-gates.md) · 6. [Premortem](docs/06-premortem.md) · 7. [Evidence](docs/07-evidence.md) · 8. [Artifact](docs/08-artifact.md) · 9. [Audit note](docs/09-audit-note.md) · 10. [Transfer reflection](docs/10-transfer-reflection.md)
