@@ -83,7 +83,8 @@ def run(break_board=None, policy=None):
     ok = {b for b, s in board_status.items() if s == 200}
     today = {f"{p['board']}:{p['id']}": p for p in postings}
     new = [k for k in today if k not in seen_before]
-    gone = [k for k in seen_before if k.split(":")[0] in ok and k not in today]
+    gone = [k for k in seen_before if k.split(":")[0] in ok and k not in today
+            and not str(seen_before[k].get("status", "")).startswith("not listed")]   # fix: do not re-count jobs already gone
     step(phase="record", what="memory diff", new=len(new), gone=len(gone), boards_ok=sorted(ok))
 
     # DECIDE relevance, then ACT on each candidate
