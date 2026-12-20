@@ -2,7 +2,7 @@
  "prediction": "docs/06-premortem.md (commit cef205b, 2026-12-17)",
  "trigger": {
   "rule": "OLD exact-match rule (Reallocation Engine build_roles_json.py)",
-  "at": "2026-12-20T04:50:25+00:00",
+  "at": "2026-12-20T06:10:02+00:00",
   "results": [
    {
     "asked_name": "Stripe",

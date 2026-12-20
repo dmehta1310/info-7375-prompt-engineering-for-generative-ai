@@ -1,0 +1,611 @@
+[
+ {
+  "board": "stripe",
+  "id": "8375966",
+  "title": "Accounts Receivable Analyst",
+  "company": "Stripe",
+  "location": "SEA, NYC",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:51+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8376775",
+  "title": "Analyst Relations Senior Manager",
+  "company": "Stripe",
+  "location": "Remote in the US",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:51+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8354560",
+  "title": "Credit Operations Analyst",
+  "company": "Stripe",
+  "location": "Chicago, IL; Atlanta, GA; Toronto, Canada",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:51+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "5601881",
+  "title": "Data Analyst",
+  "company": "Stripe",
+  "location": "US",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:51+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8194291",
+  "title": "Data Analyst, Intern",
+  "company": "Stripe",
+  "location": "New York, Seattle, South San Francisco HQ",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:51+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8397987",
+  "title": "Finance & Strategy Analyst",
+  "company": "Stripe",
+  "location": "SEA, SF, NYC, CHI",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8325189",
+  "title": "Finance & Strategy Analyst Rotational Program",
+  "company": "Stripe",
+  "location": "San Francisco",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8477964",
+  "title": "Finance & Strategy Analyst, Crypto",
+  "company": "Stripe",
+  "location": "SF, SEA, NYC, CHI ",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8335413",
+  "title": "Manager, Marketing Analytics",
+  "company": "Stripe",
+  "location": "Toronto, Chicago, Atlanta",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8194283",
+  "title": "PhD Data Scientist, Intern",
+  "company": "Stripe",
+  "location": "New York, Seattle, South San Francisco HQ",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8404120",
+  "title": "Recruiting Biz Ops - Business Analyst",
+  "company": "Stripe",
+  "location": "US-Remote, Chicago, Atlanta",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8230306",
+  "title": "Renewals Analyst",
+  "company": "Stripe",
+  "location": "Chicago, IL",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8175824",
+  "title": "Risk Operations Analyst",
+  "company": "Stripe",
+  "location": "Chicago, Atlanta, US-Remote, Toro",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8164674",
+  "title": "Sales Strategy & Operations Analyst ",
+  "company": "Stripe",
+  "location": "Chicago",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "stripe",
+  "id": "8234710",
+  "title": "Startup Products Strategy & Operations, Insights & Analytics",
+  "company": "Stripe",
+  "location": "Remote US",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:52+00:00",
+  "sponsorship": {
+   "result": "MATCH",
+   "company_asked": "Stripe",
+   "matched_row": "STRIPE INC",
+   "approvals": "1250.0",
+   "denials": "22.0",
+   "approval_rate": "98.27044025157232",
+   "source": "sponsor_subset.csv (80 Days to Stay sample, a historical subset)"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "4d3986f0-4c01-4327-a0e4-e7d9bc7bc0c3",
+  "title": "Compliance Analyst",
+  "company": "Palantir",
+  "location": "Washington, D.C.",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:54+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6",
+  "title": "Compliance Analyst",
+  "company": "Palantir",
+  "location": "New York, NY",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:54+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "62d74def-2134-427d-baa0-4783f2187266",
+  "title": "Operations Analyst - US Government",
+  "company": "Palantir",
+  "location": "Washington, D.C.",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:55+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "b14585f4-9a68-49e8-97af-3f03f2a6c357",
+  "title": "Operations Analyst - US Government",
+  "company": "Palantir",
+  "location": "New York, NY",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:55+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "a468565d-8502-4baf-8788-b7ffe233b725",
+  "title": "Operations Analyst - US Government Security",
+  "company": "Palantir",
+  "location": "Washington, D.C.",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:56+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "26032bad-d713-429d-8b04-2de7db93b5c3",
+  "title": "Procurement Operations Analyst",
+  "company": "Palantir",
+  "location": "Washington, D.C.",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:56+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "66955c3b-c530-4c4a-9d48-63b4aad61b9c",
+  "title": "Procurement Operations Analyst",
+  "company": "Palantir",
+  "location": "Denver, CO",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:56+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "d505f854-d339-448b-bf7e-46e2f32cff78",
+  "title": "Sales Finance Operations Analyst",
+  "company": "Palantir",
+  "location": "Palo Alto, CA",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:07:57+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "b4d82318-0ad6-4730-9b6e-2c8676b2e768",
+  "title": "Senior Tax Analyst",
+  "company": "Palantir",
+  "location": "Palo Alto, CA",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:08:00+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "5174e95b-2e0a-46f8-8db7-e2c837a0ac94",
+  "title": "Site Reliability Operations Analyst - Commercial",
+  "company": "Palantir",
+  "location": "New York, NY",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:08:01+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "4a9e0649-a925-4b25-914d-1eea058a3e01",
+  "title": "Site Reliability Operations Analyst - Legal",
+  "company": "Palantir",
+  "location": "Washington, D.C.",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:08:02+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "773bb739-f011-4202-88d7-362a562df0d3",
+  "title": "Site Reliability Operations Analyst - Legal",
+  "company": "Palantir",
+  "location": "New York, NY",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:08:02+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "26c63e91-64bb-4a9d-8b24-f51754bffb83",
+  "title": "Supply Chain Security Analyst",
+  "company": "Palantir",
+  "location": "Washington, D.C.",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:08:03+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ },
+ {
+  "board": "palantir",
+  "id": "7600fb76-e25e-418c-bf83-d2b1444f2dc6",
+  "title": "Supply Chain Security Analyst",
+  "company": "Palantir",
+  "location": "New York, NY",
+  "us": true,
+  "liveness_http": 200,
+  "liveness_source": "per-posting lookup 2026-12-20T06:08:06+00:00",
+  "sponsorship": {
+   "result": "UNSURE",
+   "company_asked": "Palantir",
+   "candidates": [
+    "PALANTIR TECHNOLOGIES INC"
+   ],
+   "say": "Only part of the name matches (or several rows do). Check with a real person before relying on this.",
+   "source": "sponsor_subset.csv"
+  },
+  "cpt": "pass",
+  "posting_text_is_data": true
+ }
+]
