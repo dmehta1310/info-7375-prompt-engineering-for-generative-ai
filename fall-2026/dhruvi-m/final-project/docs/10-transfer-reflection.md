@@ -1,7 +1,7 @@
 # 10 · Transfer reflection and decision
 Dhruvi Mehta · written 2026-12-19
 
-*How this was written: All choices and reasons are mine . Claude Grammar fixed only.*
+*How this was written: Claude asked the questions and listed options from my own results; the choices and reasons are mine (some picked from Claude's lists). Grammar fixed only.*
 
 ## My decision: Ship
 I choose **ship**, because the liveness check was 10/10 (`evidence/eval.json`, part C). When I use it, I'll still look at the job titles myself.

@@ -1,7 +1,7 @@
 # 04 · Plan
 Dhruvi Mehta · written 2026-12-19
 
-*How this was written: the two "My reasoning" answers are mine (Claude grammar fixed only). The step table, the evidence on each edge, and the stop list describe what `agent/radar.py` does; Claude added them as facts about the code.*
+*How this was written: the two "My reasoning" answers are mine (Claude asked, I answered, grammar fixed only). The step table, the evidence on each edge, and the stop list describe what `agent/radar.py` does; Claude added them as facts about the code.*
 
 ## Steps, in order (as run on 2026-12-19, `out/2026-12-19T203822Z_LIVE/trace.json`)
 | # | Step | Input → output | Evidence handed to the next step (testable) |

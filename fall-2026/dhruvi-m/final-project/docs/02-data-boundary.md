@@ -1,7 +1,7 @@
 # 02 · Data boundary
 Dhruvi Mehta · written 2026-12-19
 
-*How this was written:  Claude only fixed grammar and layout. Lines marked "Note" are facts Claude added, labeled as such.*
+*How this was written: Claude asked me one question at a time and explained the labels; the labels and decisions are mine. Claude only fixed grammar and layout. Lines marked "Note" are facts Claude added, labeled as such.*
 
 ## Every source, labeled
 | Source | Where it is | My label |
