@@ -70,7 +70,13 @@ Also: [STRANGER-RUN.md](STRANGER-RUN.md) · [SOURCES.md](SOURCES.md) · [FRICTIO
 | Job titles | the filter flags titles by keyword | I'll keep deciding whether a job title really fits (my reflection) | keyword matches let false friends through ("Analyst Relations Senior Manager") |
 
 ## Demo
-Recording: *(filename, link and SHA-256 added after recording)*
+- **Link:** https://drive.google.com/file/d/1OhBEV_qLGK2yyPS8RNEpLKhu_tfWvd36/view?usp=sharing
+- **Filename:** `WhatsApp Video 2026-12-20 at 01.18.49.mp4` (4 min 57 s; narrated by me; recorded with Zoom on 2026-12-20; this copy was transferred via WhatsApp)
+- **SHA-256:** `b654fd8490d86f8c50b92d8560d4c2dbd18cf3af2b98015eabc134911fa54b8e`
+- The MP4 is kept out of GitHub; it is included in the Canvas zip.
+
+## Contact
+To contest a result or report a problem: **mehta.dh@northeastern.edu** (every result shows its source row, so you can point to exactly what is wrong).
 
 ## Fresh-clone test
 See `evidence/fresh_clone_test.txt`.
