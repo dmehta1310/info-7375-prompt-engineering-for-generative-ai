@@ -13,6 +13,9 @@ Dhruvi Mehta
 **The second run (in my words):** it stoppped the working and then it ran smoothly.
 *(Factual record, added by Claude: my second live run, `out/2026-12-19T223145Z_LIVE`, reported "0 new, 364 gone", re-counting jobs already marked gone in the first run. The fix in `agent/radar.py` makes "gone" skip jobs already marked gone; the next run, `out/2026-12-19T223305Z_LIVE`, reported "0 new, 0 gone". Commit `298aed1`.)*
 
+**The second run (in my words):** it stoppped the working and then it ran smoothly.
+*(Factual record, added by Claude: my second live run, `out/2026-12-19T223145Z_LIVE`, reported "0 new, 364 gone", re-counting jobs already marked gone in the first run. The fix in `agent/radar.py` makes "gone" skip jobs already marked gone; the next run, `out/2026-12-19T223305Z_LIVE`, reported "0 new, 0 gone". Commit `298aed1`.)*
+
 **Still unresolved:** the false-friend titles still reach READY.
 
 ## Decisions I changed along the way (from my own documents)
